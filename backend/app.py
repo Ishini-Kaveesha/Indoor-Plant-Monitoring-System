@@ -84,8 +84,8 @@ def get_anomalies():
         return jsonify({"error": str(e)}), 500
 
 # -------- CONFIGURATION --------
-MONGO_URI       = "mongodb+srv://ishinikaveesha84_db_user:Test12345@indoorplants.hq7ccyz.mongodb.net/?appName=IndoorPlants"
-DB_NAME         = "plantDB"
+MONGO_URI = os.getenv("MONGO_URI")
+DB_NAME = "plantDB"
 COLLECTION_NAME = "sensorData"
 
 MQTT_BROKER     = "broker.hivemq.com"
